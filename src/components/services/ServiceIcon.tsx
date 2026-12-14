@@ -3,15 +3,20 @@ import {
   BookOpen,
   ChartColumn,
   ClipboardList,
+  Cloud,
   Code2,
   Database,
   FileCheck2,
   FlaskConical,
   Globe2,
   Layers3,
+  MonitorCheck,
+  Search,
+  Server,
   ShieldCheck,
   SlidersHorizontal,
   Stethoscope,
+  Table2,
   UsersRound,
 } from "lucide-react";
 
@@ -30,6 +35,12 @@ const icons = {
   global: Globe2,
   scale: SlidersHorizontal,
   science: FlaskConical,
+  validation: FileCheck2,
+  computer: MonitorCheck,
+  server: Server,
+  cloud: Cloud,
+  spreadsheet: Table2,
+  search: Search,
 };
 
 export function ServiceIcon({

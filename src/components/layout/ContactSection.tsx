@@ -3,6 +3,7 @@
 import { usePathname } from "next/navigation";
 import dynamic from "next/dynamic";
 import { Mail, Phone } from "lucide-react";
+import copy from "@/data/contact-page.json";
 import { shell } from "@/lib/site-styles";
 
 const ContactForm = dynamic(() => import("@/components/contact/ContactForm").then(module => module.ContactForm));
@@ -18,29 +19,22 @@ export function ContactSection() {
       <div className={`${shell} grid gap-10 lg:grid-cols-[.85fr_1.15fr] lg:gap-16`}>
         <div className="flex flex-col lg:min-h-full lg:pr-4">
           <div>
-            <span className="text-lg font-medium tracking-[.08em] text-[#80dbdc] uppercase">Contact our team</span>
-            <h2 id="contact-title" className="mt-4 text-4xl md:text-5xl xl:text-6xl leading-[1.1] font-semibold tracking-[-.025em]">Let&apos;s move research forward.</h2>
-            <p className="mt-6 max-w-125 text-lg leading-relaxed text-[#c2dce2]">Tell us what you are working on. We will help connect you with the right clinical, data or technology expertise.</p>
+            <h2 id="contact-title" className="text-4xl md:text-5xl xl:text-6xl leading-[1.1] font-semibold tracking-[-.025em]">Contact Our Team</h2>
+            <p className="mt-6 max-w-125 text-lg leading-relaxed text-[#c2dce2]">Tell us about your clinical research needs. Our experts will connect you with the right people, services, and technology to support your study goals.</p>
           </div>
 
           <div className="mt-10 border-t border-white/20 pt-7">
-            <h3 className="text-xl font-semibold text-white">A clear next step</h3>
+            <h3 className="text-xl font-semibold text-white">{copy.journey.title}</h3>
             <ol className="mt-6 space-y-5 border-l border-[#4d94a5]/60">
-              <li className="relative pl-8">
-                <span className="absolute -left-5 top-0 grid size-10 place-items-center rounded-full border border-[#66d8dc]/50 bg-[#0d4053] text-base font-semibold text-[#94e8e6]">01</span>
-                <h4 className="text-lg font-semibold text-white">Share your priorities</h4>
-                <p className="mt-1 text-lg leading-snug text-[#c2dce2]">Tell us about your study or question.</p>
-              </li>
-              <li className="relative pl-8">
-                <span className="absolute -left-5 top-0 grid size-10 place-items-center rounded-full border border-[#66d8dc]/50 bg-[#0d4053] text-base font-semibold text-[#94e8e6]">02</span>
-                <h4 className="text-lg font-semibold text-white">Connect with the right expertise</h4>
-                <p className="mt-1 text-lg leading-snug text-[#c2dce2]">We will review your needs with our team.</p>
-              </li>
-              <li className="relative pl-8">
-                <span className="absolute -left-5 top-0 grid size-10 place-items-center rounded-full border border-[#66d8dc]/50 bg-[#0d4053] text-base font-semibold text-[#94e8e6]">03</span>
-                <h4 className="text-lg font-semibold text-white">Plan what comes next</h4>
-                <p className="mt-1 text-lg leading-snug text-[#c2dce2]">Continue the conversation together.</p>
-              </li>
+              {copy.journey.steps.map((step, index) => (
+                <li key={step.icon} className="relative pl-8">
+                  <span className="absolute -left-5 top-0 grid size-10 place-items-center rounded-full border border-[#66d8dc]/50 bg-[#0d4053] text-base font-semibold text-[#94e8e6]">
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <h4 className="text-lg font-semibold text-white">{step.title}</h4>
+                  <p className="mt-1 text-lg leading-snug text-[#c2dce2]">{step.description}</p>
+                </li>
+              ))}
             </ol>
           </div>
 

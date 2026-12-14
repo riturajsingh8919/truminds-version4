@@ -1,0 +1,6 @@
+[
+  { "slug": "our-story", "label": "Our story", "href": "/about-us/our-story", "anchor": "our-story" },
+  { "slug": "markets-we-serve", "label": "Markets we serve", "href": "/about-us/markets-we-serve", "anchor": "markets-we-serve" },
+  { "slug": "our-approach", "label": "Our approach", "href": "/about-us/our-approach", "anchor": "our-approach" },
+  { "slug": "our-leadership", "label": "Our leadership", "href": "/about-us/our-leadership", "anchor": "leadership-team" }
+]

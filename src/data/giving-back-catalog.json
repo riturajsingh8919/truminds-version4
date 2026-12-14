@@ -8,7 +8,13 @@
     "image": "/images/editorial/non-profit.jpg",
     "imageAlt": "Volunteers organizing food and supplies at a community table",
     "imageWidth": 1200,
-    "imageHeight": 1800
+    "imageHeight": 1800,
+    "homeDescription": "Supporting organizations advancing medical research and improving patient lives.",
+    "homePhoto": {
+      "src": "/pageHeader/SDTM.jpg",
+      "alt": "Two researchers working together at a laboratory bench",
+      "position": "center"
+    }
   },
   {
     "slug": "employee-volunteer-programs",
@@ -19,7 +25,13 @@
     "image": "/images/editorial/giving-back.jpg",
     "imageAlt": "Community volunteers distributing supplies outdoors",
     "imageWidth": 1400,
-    "imageHeight": 933
+    "imageHeight": 933,
+    "homeDescription": "Encouraging employees to contribute their time, skills, and energy.",
+    "homePhoto": {
+      "src": "/images/editorial/giving-back.jpg",
+      "alt": "Volunteers handing out supplies at an outdoor table",
+      "position": "48% center"
+    }
   },
   {
     "slug": "community-outreach",
@@ -30,7 +42,13 @@
     "image": "/images/editorial/giving-back.jpg",
     "imageAlt": "People working together at a community supply distribution table",
     "imageWidth": 1400,
-    "imageHeight": 933
+    "imageHeight": 933,
+    "homeDescription": "Working with local communities to connect people with support and resources.",
+    "homePhoto": {
+      "src": "/images/editorial/non-profit.jpg",
+      "alt": "Community members organizing food and supplies together",
+      "position": "center"
+    }
   },
   {
     "slug": "mentorship-programs",
@@ -41,6 +59,12 @@
     "image": "/images/career/career-team.jpg",
     "imageAlt": "Colleagues sharing ideas and reviewing information around a meeting table",
     "imageWidth": 1376,
-    "imageHeight": 768
+    "imageHeight": 768,
+    "homeDescription": "Sharing knowledge and practical skills to support the next generation.",
+    "homePhoto": {
+      "src": "/pageHeader/mentorship.jpg",
+      "alt": "Healthcare colleagues reviewing documents together",
+      "position": "61% center"
+    }
   }
 ]

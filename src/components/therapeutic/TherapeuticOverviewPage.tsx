@@ -6,7 +6,7 @@ import { OverviewContact } from "@/components/overview/OverviewContact";
 import { ServiceIcon } from "@/components/services/ServiceIcon";
 import { TherapeuticIcon } from "@/components/therapeutic/TherapeuticIcon";
 import copy from "@/data/overview-pages.json";
-import { services } from "@/lib/services";
+import { serviceDirectory } from "@/lib/services";
 import { therapeuticPages } from "@/lib/therapeutic-pages";
 import { section, shell, title } from "@/lib/site-styles";
 
@@ -14,7 +14,7 @@ export function TherapeuticOverviewPage() {
   const page = copy.therapeuticAreas;
   return (
     <>
-      <OverviewHero pagePath="/therapeutic-areas" hero={page.hero} navigation={page.navigation} />
+      <OverviewHero pagePath="/therapeutic-areas" hero={page.hero} />
       <section id="therapeutic-specialties" aria-labelledby="therapeutic-specialties-title" className={`${section} copy-on-light scroll-mt-24 bg-white`}>
         <div className={shell}>
           <div className="mb-10 grid items-end gap-6 lg:grid-cols-2 lg:gap-16 xl:mb-14"><div><span className="mb-4 block text-lg font-medium text-[#00818d]">{page.specialties.eyebrow}</span><h2 id="therapeutic-specialties-title" className={title}>{page.specialties.title}<br /><span className="text-[#0068a5]">{page.specialties.highlight}</span></h2></div><p className="max-w-145 text-lg font-medium leading-[1.8] text-black">{page.specialties.description}</p></div>
@@ -29,7 +29,7 @@ export function TherapeuticOverviewPage() {
       <section id="therapeutic-support" aria-labelledby="therapeutic-support-title" className={`${section} copy-on-light scroll-mt-24 border-t border-[#dce9ed] bg-[#f2f8f9]`}>
         <div className={shell}>
           <div className="mb-10 grid items-end gap-6 lg:grid-cols-2 lg:gap-16 xl:mb-14"><div><span className="mb-4 block text-lg font-medium text-[#00818d]">{page.delivery.eyebrow}</span><h2 id="therapeutic-support-title" className={title}>{page.delivery.title}<br /><span className="text-[#0068a5]">{page.delivery.highlight}</span></h2></div><p className="max-w-145 text-lg font-medium leading-[1.8] text-black">{page.delivery.description}</p></div>
-          <nav aria-label="Related clinical services" className="grid gap-4 md:grid-cols-2 xl:grid-cols-4">{services.map(service => <Link key={service.slug} href={`/services/${service.slug}`} className="group flex min-w-0 flex-col rounded-2xl border border-[#d3e5e9] bg-white p-6 transition-colors hover:border-[#8bc6d1] hover:bg-[#fcfefe] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#0068a5]"><ServiceIcon name={service.detail.overview.highlights[0].icon} size={29} className="mb-6 text-[#008995]" /><h3 className="text-2xl font-semibold leading-tight tracking-tight text-[#0a2038]">{service.title}</h3><p className="mt-3 mb-6 text-lg font-medium leading-[1.8] text-black">{service.description}</p><span className="mt-auto flex items-center justify-between gap-3 text-lg font-medium text-[#0068a5]">{page.delivery.linkLabel}<ArrowUpRight size={20} className="shrink-0" aria-hidden="true" /></span></Link>)}</nav>
+          <nav aria-label="Related clinical services" className="grid gap-4 md:grid-cols-2 xl:grid-cols-3">{serviceDirectory.map(service => <Link key={service.slug} href={`/services/${service.slug}`} className="group flex min-w-0 flex-col rounded-2xl border border-[#d3e5e9] bg-white p-6 transition-colors hover:border-[#8bc6d1] hover:bg-[#fcfefe] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-[#0068a5]"><ServiceIcon name={service.icon} size={29} className="mb-6 text-[#008995]" /><h3 className="text-2xl font-semibold leading-tight tracking-tight text-[#0a2038]">{service.title}</h3><p className="mt-3 mb-6 text-lg font-medium leading-[1.8] text-black">{service.description}</p><span className="mt-auto flex items-center justify-between gap-3 text-lg font-medium text-[#0068a5]">{page.delivery.linkLabel}<ArrowUpRight size={20} className="shrink-0" aria-hidden="true" /></span></Link>)}</nav>
           <OverviewContact />
         </div>
       </section>

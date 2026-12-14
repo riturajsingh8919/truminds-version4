@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function TermsAndConditionsPage() {
   return (
     <PolicyPage
+      path="/terms-and-conditions"
       heading="Terms & Conditions"
       intro="These basic terms describe the use of this public website. Any clinical research or professional services are governed by separate agreements."
       sections={[

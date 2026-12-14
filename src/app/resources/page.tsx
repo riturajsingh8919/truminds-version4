@@ -1,14 +1,14 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDownRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import {
   InteriorContact,
   InteriorHero,
 } from "@/components/layout/InteriorPage";
-import { ResourceCategoryGrid } from "@/components/resources/ResourceNavigation";
-import { resourceContent } from "@/lib/resources";
-import { bodyCopy, shell } from "@/lib/site-styles";
+import { ResourceNavigation } from "@/components/resources/ResourceNavigation";
+import { resourceCategories, resourceContent } from "@/lib/resources";
+import { bodyCopy, shell, title } from "@/lib/site-styles";
 
 export const metadata: Metadata = {
   title: "Resources & Insights | TruMinds Clinical",
@@ -17,6 +17,7 @@ export const metadata: Metadata = {
 };
 
 const topics = resourceContent.legacyInsights;
+const newsAndEvents = resourceCategories.filter(({ slug }) => slug === "news" || slug === "events");
 
 export default function ResourcesPage() {
   return (
@@ -27,31 +28,27 @@ export default function ResourcesPage() {
         title={resourceContent.hub.title}
         description={resourceContent.hub.description}
       />
-      <ResourceCategoryGrid />
-      <section id="insights" className="scroll-mt-40 py-20">
+      <ResourceNavigation />
+      <section id="news-and-events" aria-labelledby="news-and-events-title" className="scroll-mt-28 border-b border-[#dce9ed] bg-[#f2f8f9] py-10 md:py-14">
         <div className={shell}>
-          <h2 className="sr-only">Explore perspectives</h2>
-          <div className="grid gap-3 md:grid-cols-3">
-            {topics.map((topic) => (
+          <h2 id="news-and-events-title" className={title}>News &amp; Events</h2>
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
+            {newsAndEvents.map((category) => (
               <Link
-                className="group flex min-h-40 flex-col justify-between border-t-2 border-[#02aaa8] bg-[#f2f8f9] p-6 text-[#0a2940] transition-colors hover:bg-[#e1f3f2]"
-                href={"#" + topic.id}
-                key={topic.id}
+                key={category.slug}
+                href={`/resources/${category.slug}`}
+                className="rounded-2xl border border-[#d5e5e9] bg-white p-5 transition-colors hover:border-[#7db8c7] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0068a5] sm:p-6"
               >
-                <span className="text-lg font-medium text-[#006b78]">
-                  {topic.number}
-                </span>
-                <strong className="text-xl leading-snug">{topic.title}</strong>
-                <ArrowDownRight
-                  className="self-end text-[#008c98] transition-transform group-hover:translate-x-1"
-                  size={20}
-                />
+                <h3 className="flex items-center justify-between gap-3 text-2xl font-semibold text-[#0a2038]">
+                  {category.title}<ArrowRight size={20} className="shrink-0 text-[#0068a5]" aria-hidden="true" />
+                </h3>
+                <p className="mt-2 text-lg leading-relaxed text-[#38546a]">{category.description}</p>
               </Link>
             ))}
           </div>
         </div>
       </section>
-      <div>
+      <div id="insights">
         {topics.map((topic, index) => (
           <article
             className={`copy-on-light scroll-mt-28 py-20 md:py-28 ${index % 2 ? "bg-[#f2f8f9]" : "bg-white"}`}

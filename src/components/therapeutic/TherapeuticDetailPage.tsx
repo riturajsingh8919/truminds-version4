@@ -1,9 +1,10 @@
+import { SectionNavigation } from "@/components/layout/SectionNavigation";
 import Link from "next/link";
 import { InnerPageHero } from "@/components/layout/InnerPageHero";
 import { TherapeuticFocusGroups } from "@/components/therapeutic/TherapeuticFocusGroups";
 import { TherapeuticAtlas } from "@/components/therapeutic/TherapeuticAtlas";
 import { TherapeuticIcon } from "@/components/therapeutic/TherapeuticIcon";
-import { therapeuticDeliveryModels, therapeuticPageCopy, type TherapeuticPage } from "@/lib/therapeutic-pages";
+import { therapeuticDeliveryModels, therapeuticPageCopy, therapeuticPages, type TherapeuticPage } from "@/lib/therapeutic-pages";
 import { section, shell, title } from "@/lib/site-styles";
 
 export function TherapeuticDetailPage({ area }: { area: TherapeuticPage }) {
@@ -11,6 +12,7 @@ export function TherapeuticDetailPage({ area }: { area: TherapeuticPage }) {
   return (
     <>
       <InnerPageHero pagePath={`/therapeutic-areas/${area.slug}`} titleId="therapeutic-title" title={area.title} description={content.hero.description} ancestors={[{ label: therapeuticPageCopy.areasLabel, href: "/therapeutic-areas" }]} />
+      <SectionNavigation label="Therapeutic area pages" layout="grid" current={`/therapeutic-areas/${area.slug}`} links={therapeuticPages.map(item => ({ label: item.title, href: `/therapeutic-areas/${item.slug}` }))} />
       <section id="therapeutic-overview" aria-labelledby="therapeutic-overview-title" className={`${section} copy-on-light scroll-mt-24 bg-white`}>
         <div className={`${shell} grid items-start gap-8 lg:grid-cols-[minmax(0,.85fr)_minmax(0,1.15fr)] lg:gap-16 xl:gap-24`}>
           <div><span className="mb-4 block text-lg font-medium text-[#00818d]">{content.overview.eyebrow}</span><h2 id="therapeutic-overview-title" className={title}>{content.overview.title}<br /><span className="text-[#0068a5]">{content.overview.highlight}</span></h2></div>

@@ -1,7 +1,7 @@
 {
   "metadata": {
     "title": "Contact Us | TruMinds Clinical",
-    "description": "Connect with TruMinds Clinical for clinical research, FSP, clinical staffing and TruForm enquiries. Find our offices in Texas, New Jersey, Canada, India and the UK."
+    "description": "Connect with TruMinds Clinical for clinical research, FSP, clinical staffing and TruForm enquiries. Find our offices in Texas, New Jersey, Canada, the UK and India."
   },
   "hero": {
     "eyebrow": "Contact TruMinds Clinical",
@@ -15,16 +15,16 @@
   "journey": {
     "title": "A clear next step",
     "steps": [
-      { "title": "Share your priorities", "description": "Tell us about your study or question.", "icon": "message" },
-      { "title": "Connect with the right expertise", "description": "We will review your needs with our team.", "icon": "people" },
-      { "title": "Plan what comes next", "description": "Continue the conversation together.", "icon": "next" }
+      { "title": "Share Your Requirements", "description": "Tell us about your study, project, or business needs.", "icon": "message" },
+      { "title": "Connect With Our Experts", "description": "Our team will identify the right expertise and solutions.", "icon": "people" },
+      { "title": "Move Forward Together", "description": "We will work with you to develop the right approach.", "icon": "next" }
     ]
   },
   "offices": {
     "eyebrow": "Our global presence",
     "title": "Connected teams.",
     "highlight": "Across borders.",
-    "description": "Find TruMinds in the United States, Canada, India and the United Kingdom. Explore our locations and open an address for directions.",
+    "description": "Find TruMinds in the United States, Canada, the United Kingdom and India. Explore our locations and open an address for directions.",
     "count": "5 offices · 4 countries",
     "directionsLabel": "View on map",
     "mapHint": "Hover or focus on a location to explore our connected markets."

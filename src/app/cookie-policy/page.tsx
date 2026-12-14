@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function CookiePolicyPage() {
   return (
     <PolicyPage
+      path="/cookie-policy"
       heading="Cookie Policy"
       intro="This page describes the website's current use of cookies and how you can manage them in your browser."
       sections={[

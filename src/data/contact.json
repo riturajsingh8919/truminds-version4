@@ -34,6 +34,16 @@
       ]
     },
     {
+      "id": "uk",
+      "name": "UK",
+      "country": "United Kingdom",
+      "flag": "gb",
+      "address": [
+        "71-75 Shelton Street, Covent Garden",
+        "London, WC2H 9JQ"
+      ]
+    },
+    {
       "id": "india",
       "name": "India",
       "country": "India",
@@ -42,16 +52,6 @@
         "Plot No.13, H.No.2-48/13",
         "Telecom Nagar, Gachibowli",
         "Hyderabad, Telangana 500032."
-      ]
-    },
-    {
-      "id": "uk",
-      "name": "UK",
-      "country": "United Kingdom",
-      "flag": "gb",
-      "address": [
-        "71-75 Shelton Street, Covent Garden",
-        "London, WC2H 9JQ"
       ]
     }
   ]

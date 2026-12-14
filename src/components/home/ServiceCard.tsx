@@ -10,6 +10,7 @@ type ServiceCardProps = {
   alt: string;
   href: string;
   imagePosition: string;
+  landscape?: boolean;
 };
 
 export function ServiceCard({
@@ -20,28 +21,29 @@ export function ServiceCard({
   alt,
   href,
   imagePosition,
+  landscape = false,
 }: ServiceCardProps) {
   return (
     <Link
       href={href}
       aria-label={`${title}: ${hoverDescription}`}
-      className="copy-on-light group relative isolate block transform-gpu overflow-hidden rounded-[1.75rem] bg-white text-[#0a2038] shadow-[0_18px_38px_rgba(0,8,25,.25)] ring-1 ring-white/10 [transform:perspective(1000px)_rotateX(0deg)_rotateY(0deg)] transition-[transform,box-shadow] duration-700 ease-[cubic-bezier(.2,.7,.2,1)] hover:shadow-[0_32px_65px_rgba(0,8,25,.42)] hover:[transform:perspective(1000px)_rotateX(2deg)_rotateY(-2deg)_translateY(-10px)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#77dbdf] focus-visible:[transform:perspective(1000px)_rotateX(2deg)_rotateY(-2deg)_translateY(-10px)] motion-reduce:transform-none motion-reduce:transition-none"
+      className="copy-on-light group relative isolate flex min-w-0 transform-gpu flex-col overflow-hidden rounded-[1.75rem] bg-white text-[#0a2038] shadow-[0_18px_38px_rgba(0,8,25,.25)] ring-1 ring-white/10 [transform:perspective(1000px)_rotateX(0deg)_rotateY(0deg)] transition-[transform,box-shadow] duration-700 ease-[cubic-bezier(.2,.7,.2,1)] hover:shadow-[0_32px_65px_rgba(0,8,25,.42)] hover:[transform:perspective(1000px)_rotateX(2deg)_rotateY(-2deg)_translateY(-10px)] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0068a5] focus-visible:[transform:perspective(1000px)_rotateX(2deg)_rotateY(-2deg)_translateY(-10px)] motion-reduce:transform-none motion-reduce:transition-none"
     >
-      <div className="relative aspect-[4/5] overflow-hidden bg-[#12384d]">
+      <div className={`relative shrink-0 overflow-hidden bg-[#12384d] ${landscape ? "aspect-4/3" : "aspect-[4/5]"}`}>
         <Image
           src={image}
           alt={alt}
           fill
-          sizes="(max-width: 639px) 100vw, (max-width: 1279px) 50vw, 25vw"
+          sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 25vw"
           className="object-cover transition-[scale] duration-1000 ease-out group-hover:scale-[1.06] group-focus-visible:scale-[1.06] motion-reduce:transition-none"
           style={{ objectPosition: imagePosition }}
         />
       </div>
-      <div className="relative z-10 -mt-4 flex min-h-40 flex-col justify-center rounded-t-[1.25rem] bg-white px-5 py-5 text-center sm:px-6">
+      <div className="relative z-10 -mt-4 flex min-h-40 grow flex-col justify-center rounded-t-[1.25rem] bg-white px-5 py-5 text-center sm:px-6">
         <h3 className="text-2xl xl:text-[28px] leading-tight font-semibold tracking-[-.01em]">
           {title}
         </h3>
-        <p className="mt-2 line-clamp-2 text-lg leading-[1.5] font-medium text-[#49677b]">
+        <p className={`mt-2 text-lg leading-[1.5] font-medium text-[#49677b] ${landscape ? "" : "line-clamp-2"}`}>
           {description}
         </p>
       </div>

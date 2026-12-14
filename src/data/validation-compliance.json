@@ -1,0 +1,188 @@
+{
+  "groups": [
+    {
+      "id": "validation",
+      "title": "Validation",
+      "pageTitle": "Validation Services",
+      "icon": "validation",
+      "imagePath": "/truminds-ai/truform-sdtm",
+      "description": "Risk-based GxP system validation from implementation and qualification through software releases and data migration.",
+      "headline": "Evidence that systems are fit for their intended use",
+      "introTitle": "Test the workflows your team relies on",
+      "intro": "Start with the system’s intended use and the risks of a failure. TruMinds helps teams translate those risks into testable requirements, document the evidence for release, and plan how to keep validation current as the system changes.",
+      "capabilitiesTitle": "Systems, infrastructure, and data",
+      "capabilitiesDescription": "Explore support for computer systems, hosting platforms, cloud software, end-user tools, and regulated data transfers.",
+      "contactDescription": "Tell us what you’re implementing, changing, or migrating. We’ll discuss how to scope the testing and evidence around your system."
+    },
+    {
+      "id": "compliance",
+      "title": "Compliance",
+      "pageTitle": "Compliance Services",
+      "icon": "safety",
+      "imagePath": "/resources",
+      "description": "GxP compliance support for electronic records, data integrity, gap assessment, and inspection readiness.",
+      "headline": "A clear plan for control gaps and inspection readiness",
+      "introTitle": "Know where the gaps are and what to fix first",
+      "intro": "Understand how your systems and procedures support regulated work today. TruMinds helps quality and system owners review controls, agree on remediation priorities, and prepare the evidence teams will need for an audit or inspection.",
+      "capabilitiesTitle": "Controls, evidence, and readiness",
+      "capabilitiesDescription": "Explore support for electronic records and signatures, data integrity, GxP gap assessment, and audit or inspection preparation.",
+      "contactDescription": "Tell us which systems, records, or upcoming reviews are in scope. We’ll discuss the assessment and preparation your team needs."
+    }
+  ],
+  "capabilities": [
+    {
+      "slug": "computer-system-validation",
+      "group": "validation",
+      "title": "Computer System Validation (CSV)",
+      "icon": "computer",
+      "summary": "Validate GxP systems against their intended use, with testing and documentation scaled to risk.",
+      "heading": "From intended use to release evidence",
+      "introduction": "We support the validation lifecycle for GAMP 5 Category 3, 4, and 5 systems, from standard software to configured and custom applications. We work with your team to define how the system will be used and trace critical requirements through testing and approval.",
+      "scenario": "You’re deploying a configured clinical application and need a clear record of which workflows were tested, how deviations were resolved, and what Quality needs to review before release.",
+      "workstreams": [
+        { "title": "Define intended use and scope", "text": "Document user requirements, identify GxP impact, and use a functional risk assessment to decide where validation effort belongs." },
+        { "title": "Test the workflows that matter", "text": "Plan installation, operational, and performance qualification (IQ/OQ/PQ) as appropriate. Connect test cases to requirements and capture results, deviations, and retest evidence." },
+        { "title": "Prepare the release and handover", "text": "Summarize the evidence, open items, and release rationale. Define what the business owner will review when configuration, workflows, or intended use change." }
+      ],
+      "deliverables": ["Validation plan and user requirements specification (URS)", "Functional risk assessment and traceability matrix", "Qualification protocols and executed test records", "Validation summary report (VSR)"],
+      "references": [
+        { "label": "ISPE GAMP 5 Guide", "href": "https://ispe.org/index.php/publications/guidance-documents/gamp-5-guide-2nd-edition" }
+      ]
+    },
+    {
+      "slug": "infrastructure-qualification",
+      "group": "validation",
+      "title": "Infrastructure Qualification",
+      "icon": "server",
+      "summary": "Document and qualify the servers, networks, and hosting infrastructure that support GxP applications.",
+      "heading": "A documented baseline for the systems underneath",
+      "introduction": "Start with a clear picture of the infrastructure your regulated applications depend on. We help define the scope of qualification across servers, networks, virtualization, and data center services, and agree on evidence with the teams that operate them.",
+      "scenario": "You’re moving a GxP application to a new hosting environment and need to document installation, operating responsibilities, and recovery evidence before production use.",
+      "workstreams": [
+        { "title": "Map the environment", "text": "Inventory the relevant components, dependencies, and managed services. Record environment boundaries and the configuration baseline used for qualification." },
+        { "title": "Qualify installation and operation", "text": "Verify that infrastructure is installed and configured as specified. Record responsibility for monitoring, routine maintenance, and controlled changes." },
+        { "title": "Review backup and recovery evidence", "text": "Agree on the recovery scenarios and acceptance criteria. Review backup and restoration evidence and document any follow-up needed to meet operational requirements." }
+      ],
+      "deliverables": ["Infrastructure inventory and configuration baseline", "Installation qualification (IQ) records", "Backup, restore, and disaster recovery evidence", "Operational ownership and handover record"]
+    },
+    {
+      "slug": "cloud-saas-validation",
+      "group": "validation",
+      "title": "Cloud & SaaS Validation",
+      "icon": "cloud",
+      "summary": "Assess cloud suppliers, clarify shared responsibilities, and plan targeted regression testing for releases.",
+      "heading": "Keep validation current through supplier releases",
+      "introduction": "In a cloud or software-as-a-service (SaaS) deployment, the supplier operates parts of the system your team relies on. We help you review supplier evidence, document who owns each control, and validate your organization’s configuration and workflows.",
+      "scenario": "Your SaaS vendor deploys regular updates and you need a repeatable way to decide which releases require testing or review.",
+      "workstreams": [
+        { "title": "Assess the supplier and service", "text": "Review available supplier documentation, audit evidence, and service-level agreements (SLAs). Identify where your team needs additional evidence or follow-up." },
+        { "title": "Assign responsibility for controls", "text": "Map who owns configuration, access, incident communication, backup, and release notifications. Agree on where each party records evidence." },
+        { "title": "Define release and regression review", "text": "Review release notes for changes to critical workflows. Use those findings to choose targeted regression tests and document the rationale for acceptance." }
+      ],
+      "deliverables": ["Supplier assessment and SLA review", "Shared-responsibility matrix", "Configuration and critical workflow test evidence", "Release impact and regression testing plan"]
+    },
+    {
+      "slug": "spreadsheet-euc-validation",
+      "group": "validation",
+      "title": "Spreadsheet & EUC Validation",
+      "icon": "spreadsheet",
+      "summary": "Verify calculations, protect approved versions, and validate end-user tools that handle regulated records.",
+      "heading": "Make critical calculations traceable",
+      "introduction": "We help teams validate spreadsheets and other end-user computing (EUC) tools used for regulated calculations, records, or decisions. The work centers on the actual workbook or tool, the people who use it, and the consequences of incorrect output.",
+      "scenario": "A team relies on an Excel workbook for a GxP calculation and needs to show that its formulas work, its approved template is controlled, and reviewers can identify the version used.",
+      "workstreams": [
+        { "title": "Inventory tools and intended uses", "text": "Identify workbook owners, input sources, key calculations, and downstream decisions. Prioritize the tools with the greatest impact on regulated work." },
+        { "title": "Verify calculations", "text": "Check formulas, references, and expected outputs against independent examples. Test relevant boundary conditions and review how the tool handles missing or invalid inputs." },
+        { "title": "Control access and revisions", "text": "Review protected cells, template access, approved versions, and change review. Document when the workbook needs retesting and who authorizes revisions." }
+      ],
+      "deliverables": ["Tool inventory and risk classification", "Formula verification and test records", "Workbook protection and version control review", "Approval and change review instructions"]
+    },
+    {
+      "slug": "data-migration-validation",
+      "group": "validation",
+      "title": "Data Migration Validation",
+      "icon": "data",
+      "summary": "Verify mapping, reconciliation, and cutover evidence when regulated data moves between systems.",
+      "heading": "Show what moved and how it was checked",
+      "introduction": "A successful migration requires confidence that records are complete, usable, and still understandable in the destination. We help teams define the source and target scope, verify transformations, and build the reconciliation evidence for cutover.",
+      "scenario": "You’re replacing a legacy platform and must reconcile transferred records, explain exceptions, and retain access to records that stay in the legacy archive.",
+      "workstreams": [
+        { "title": "Specify data scope and mapping", "text": "Document required fields, relationships, metadata, and transformations. Agree which records will move, which will be retained separately, and how each will remain available." },
+        { "title": "Rehearse and reconcile", "text": "Run a trial migration and compare counts and critical field values. Review exceptions with the business owner and capture corrective actions and retest results." },
+        { "title": "Verify production cutover", "text": "Repeat the agreed checks against the production transfer, document exceptions and decisions, and confirm ownership of the destination and legacy records." }
+      ],
+      "deliverables": ["Migration plan and source-to-target mapping", "Trial migration and reconciliation evidence", "Exception log and cutover acceptance record"]
+    },
+    {
+      "slug": "part-11-annex-11",
+      "group": "compliance",
+      "title": "21 CFR Part 11 & Annex 11",
+      "icon": "regulatory",
+      "summary": "Assess electronic records and signatures against applicable requirements and prioritize remediation.",
+      "heading": "Connect electronic record controls to evidence",
+      "introduction": "We help quality teams scope and assess electronic records and signatures against applicable FDA 21 CFR Part 11 requirements and EU GMP Annex 11 expectations. The assessment considers configuration, procedures, and how people create, approve, retrieve, and retain records.",
+      "scenario": "You’re introducing electronic approvals across multiple systems and need to establish which records are in scope, where signatures are applied, and which gaps require action before rollout.",
+      "workstreams": [
+        { "title": "Determine applicability", "text": "Review record types, their regulated use, and relevant requirements with your quality team. Identify the systems, records, and signature workflows to assess." },
+        { "title": "Review technical and procedural controls", "text": "Walk through access, electronic signatures, audit trails, record copies, and retention where relevant. Capture the configuration or procedures that support each control." },
+        { "title": "Prioritize remediation", "text": "Record the impact of each gap, agree on technical or procedural changes, and define the evidence needed to verify closure." }
+      ],
+      "deliverables": ["Applicability assessment and scope", "Requirements-to-controls gap matrix", "Prioritized remediation plan and closure criteria"],
+      "references": [
+        { "label": "FDA guidance on 21 CFR Part 11", "href": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/part-11-electronic-records-electronic-signatures-scope-and-application" },
+        { "label": "European Commission EudraLex Volume 4, including Annex 11", "href": "https://health.ec.europa.eu/medicinal-products/eudralex/eudralex-volume-4_en" }
+      ]
+    },
+    {
+      "slug": "data-integrity",
+      "group": "compliance",
+      "title": "Data Integrity (ALCOA+)",
+      "icon": "search",
+      "summary": "Follow regulated data from creation to archive and strengthen audit trail review and ownership.",
+      "heading": "Understand where records can lose context",
+      "introduction": "We use ALCOA+ principles to assess whether regulated records remain traceable, complete, and usable as they move across people, systems, and time. The review follows the original record and the metadata needed to interpret it.",
+      "scenario": "Results move from a source system through a manual transfer and into a reporting tool, and teams need to know where changes are captured and who reviews them.",
+      "workstreams": [
+        { "title": "Map the data lifecycle", "text": "Follow representative records through creation, review, transfer, reporting, and retention. Identify the authoritative record, supporting metadata, and owners at each handoff." },
+        { "title": "Assess risks to record integrity", "text": "Review manual transcription, interfaces, access, corrections, and the ability to retrieve complete records. Prioritize risks based on the affected workflow and how the data is used." },
+        { "title": "Put audit trail review into practice", "text": "Define the events reviewers should look for, the frequency that fits the risk, and how findings are documented and escalated." }
+      ],
+      "deliverables": ["Data-flow maps and ownership record", "Data integrity risk assessment", "Audit trail review procedure and remediation priorities"],
+      "references": [
+        { "label": "MHRA guidance on GxP data integrity", "href": "https://www.gov.uk/government/publications/guidance-on-gxp-data-integrity" }
+      ]
+    },
+    {
+      "slug": "gxp-gap-assessments",
+      "group": "compliance",
+      "title": "GxP & Gap Assessments",
+      "icon": "quality",
+      "summary": "Determine GxP impact, review system categorization, and prioritize gaps in existing controls.",
+      "heading": "Turn a mixed system inventory into a plan",
+      "introduction": "We review each system’s intended use, its effect on regulated processes, and its existing documentation. The assessment helps quality and system owners distinguish higher-priority gaps from items that can be addressed through routine maintenance.",
+      "scenario": "You’ve inherited a portfolio of legacy systems with inconsistent validation records and need a practical order for review, remediation, and requalification.",
+      "workstreams": [
+        { "title": "Establish a reliable inventory", "text": "Identify owners, interfaces, regulated processes, and available evidence. Document the system’s intended use and record how GxP impact was determined." },
+        { "title": "Categorize and assess risk", "text": "Use GAMP categorization where appropriate and complete an initial risk assessment. Review validation files and operating controls against the agreed assessment criteria." },
+        { "title": "Sequence the remediation work", "text": "Group issues by impact and dependency. Capture owners, priorities, and the evidence needed to close each gap." }
+      ],
+      "deliverables": ["System inventory and GxP determinations", "GAMP categorization and initial risk assessment (IRA)", "Evidence gap register and remediation roadmap"]
+    },
+    {
+      "slug": "audit-inspection-readiness",
+      "group": "compliance",
+      "title": "Audit & Inspection Readiness",
+      "icon": "validation",
+      "summary": "Rehearse inspections, assess suppliers, and organize evidence and corrective actions ahead of review.",
+      "heading": "Get people and evidence ready for review",
+      "introduction": "We help teams prepare for regulatory inspections and customer or supplier audits by reviewing representative records and practicing how to respond to evidence requests. Findings are translated into actions that teams can track and verify.",
+      "scenario": "An inspection or customer audit is approaching and several teams need to coordinate record retrieval, interviews, and follow-up on open findings.",
+      "workstreams": [
+        { "title": "Build the evidence index", "text": "Identify likely records and the people who own them. Confirm how to retrieve approved copies, explain document history, and respond to requests." },
+        { "title": "Run a mock inspection or supplier audit", "text": "Walk through realistic requests and interview scenarios. Assess whether procedures, system evidence, and staff accounts agree in practice." },
+        { "title": "Develop corrective and preventive actions", "text": "Document findings and support root-cause review, corrective and preventive action (CAPA) planning, and effectiveness checks with the accountable owners." }
+      ],
+      "deliverables": ["Readiness checklist and evidence index", "Mock inspection or supplier audit findings", "CAPA action plan with owners and effectiveness criteria"]
+    }
+  ]
+}

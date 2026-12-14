@@ -2,12 +2,12 @@ import Link from "next/link";
 import { ArrowRight, BookOpen, ClipboardList, MessagesSquare } from "lucide-react";
 import { InnerPageHero } from "@/components/layout/InnerPageHero";
 import { pageHeaderImages } from "@/data/page-header-images";
-import { ResourceNavigation } from "./ResourceNavigation";
+import { SectionNavigation } from "@/components/layout/SectionNavigation";
 import {
   ResourceAction, ResourceStoryLink, resourceBody, resourceFocus,
 } from "./ResourceEditorial";
 import {
-  getResourceArticles, resourceContent, type ResourceArticle, type ResourceCategory, type ResourceSection,
+  getResourceArticles, resourceContent, resourceHref, type ResourceArticle, type ResourceCategory, type ResourceSection,
 } from "@/lib/resources";
 import { shell } from "@/lib/site-styles";
 
@@ -190,7 +190,11 @@ export function ResourceArticlePage({ article, category }: Story) {
           { label: category.title, href: `/resources/${category.slug}` },
         ]}
       />
-      <ResourceNavigation current={category.slug} />
+      <SectionNavigation
+        label={`${category.title} articles`}
+        current={resourceHref(article)}
+        links={getResourceArticles(category.slug).map(item => ({ label: item.title, href: resourceHref(item) }))}
+      />
       <StoryLayout article={article} />
       <RelatedReading article={article} category={category} />
     </>

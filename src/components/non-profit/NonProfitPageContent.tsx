@@ -1,18 +1,20 @@
+import { SectionNavigation } from "@/components/layout/SectionNavigation";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import { InnerPageHero } from "@/components/layout/InnerPageHero";
 import { AnimatedPillLink } from "@/components/common/AnimatedPillLink";
 import { GivingBackIcon } from "@/components/giving-back/GivingBackIcon";
 import copy from "@/data/non-profit.json";
-import { getGivingInitiatives, givingBackMain } from "@/lib/giving-back";
+import { getGivingInitiatives, givingBackAreas, givingBackMain } from "@/lib/giving-back";
 import { section, shell, title } from "@/lib/site-styles";
 
 export function NonProfitPageContent() {
   const priorities = getGivingInitiatives(copy.priorities.initiativeIds);
   return (
     <>
-      <InnerPageHero pagePath="/non-profit" titleId="non-profit-page-title" title={copy.hero.title} highlight={copy.hero.highlight} breadcrumbLabel="Non-profit" description={copy.hero.description} actions={<><Link href="#non-profit-priorities" className="inline-flex min-h-11 items-center border-b border-[#0068a5] text-lg font-medium text-[#0068a5] hover:text-[#004a85] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0068a5]">{copy.hero.primaryLabel}</Link><Link href="#contact" className="inline-flex min-h-11 items-center text-lg font-medium text-[#234b61] underline underline-offset-4 hover:text-[#0068a5] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#0068a5]">{copy.hero.secondaryLabel}</Link></>} />
+      <InnerPageHero pagePath="/non-profit" titleId="non-profit-page-title" title={copy.hero.title} highlight={copy.hero.highlight} breadcrumbLabel="Non-profit" description={copy.hero.description} />
 
+      <SectionNavigation label="Giving Back pages" links={givingBackAreas.map(item => ({ label: item.shortTitle, href: `/giving-back/${item.slug}` }))} />
       <section aria-labelledby="non-profit-overview-title" className={`${section} copy-on-light bg-white`}>
         <div className={shell}>
           <div className="grid items-start gap-8 lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)] lg:gap-16 xl:gap-24"><div><span className="mb-4 block text-lg font-medium text-[#00818d]">{copy.overview.eyebrow}</span><h2 id="non-profit-overview-title" className={title}>{copy.overview.title}<br /><span className="text-[#0068a5]">{copy.overview.highlight}</span></h2></div><div className="space-y-5 border-l-2 border-[#b4dce2] pl-5 sm:pl-8 lg:mt-2"><p className="text-lg font-medium leading-[1.8] text-black">{copy.overview.description}</p><p className="text-lg font-medium leading-[1.8] text-black">{givingBackMain.commitment.paragraphs[0]}</p></div></div>

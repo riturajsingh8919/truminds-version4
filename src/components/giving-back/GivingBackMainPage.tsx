@@ -1,3 +1,4 @@
+import { SectionNavigation } from "@/components/layout/SectionNavigation";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowDownRight, ArrowUpRight } from "lucide-react";
@@ -5,13 +6,14 @@ import { GivingBackAreaCards } from "@/components/giving-back/GivingBackAreaCard
 import { GivingBackHero } from "@/components/giving-back/GivingBackHero";
 import { GivingBackIcon } from "@/components/giving-back/GivingBackIcon";
 import { GivingBackInitiatives } from "@/components/giving-back/GivingBackInitiatives";
-import { givingBackCopy as copy, givingBackMain as page, givingInitiatives } from "@/lib/giving-back";
+import { givingBackCopy as copy, givingBackMain as page, givingBackAreas, givingInitiatives } from "@/lib/giving-back";
 import { section, shell, title } from "@/lib/site-styles";
 
 export function GivingBackMainPage() {
   return (
     <>
       <GivingBackHero pagePath="/giving-back" {...page.hero} />
+      <SectionNavigation label="Giving Back pages" links={givingBackAreas.map(item => ({ label: item.shortTitle, href: `/giving-back/${item.slug}` }))} />
       <section id="giving-purpose" aria-labelledby="giving-purpose-title" className={`${section} copy-on-light scroll-mt-24 bg-white`}>
         <div className={`${shell} grid items-start gap-8 lg:grid-cols-[minmax(0,.8fr)_minmax(0,1.2fr)] lg:gap-16 xl:gap-24`}>
           <div><span className="mb-4 block text-lg font-medium text-[#00818d]">{page.mission.eyebrow}</span><h2 id="giving-purpose-title" className={title}>{page.mission.title}<br /><span className="text-[#0068a5]">{page.mission.highlight}</span></h2></div>

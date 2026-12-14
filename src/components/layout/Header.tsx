@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronDown, Menu, X } from "lucide-react";
-import { useEffect, useRef, useState, type KeyboardEvent, type MouseEvent } from "react";
+import { useEffect, useLayoutEffect, useRef, useState, type KeyboardEvent, type MouseEvent } from "react";
 import { headerNavigation, isHeaderItemActive, type HeaderItem } from "@/data/header-navigation";
 import { useUrlFragment } from "@/lib/use-url-fragment";
 import { shell } from "@/lib/site-styles";
@@ -103,6 +103,33 @@ export function Header() {
     };
   }, []);
 
+  useLayoutEffect(() => {
+    const header = headerRef.current;
+    const popup = header?.querySelector<HTMLElement>("[data-submenu]:not([hidden])");
+    const trigger = popup?.parentElement?.querySelector<HTMLElement>("[data-parent-link]");
+    const primary = popup?.querySelector<HTMLElement>("[data-dropdown-primary]");
+    const panel = popup?.querySelector<HTMLElement>("[data-dropdown-panel]");
+    if (!header || !popup || !trigger || !primary || !panel) return;
+
+    const align = () => {
+      const gutter = 12;
+      const viewportWidth = document.documentElement.clientWidth;
+      // Keep the main list anchored when the nested panel opens beside it.
+      const listWidth = primary.offsetWidth + (panel.offsetWidth - panel.clientWidth);
+      const preferredLeft = trigger.getBoundingClientRect().right - listWidth;
+      const maxLeft = viewportWidth - popup.offsetWidth - gutter;
+      const left = Math.max(gutter, Math.min(preferredLeft, maxLeft));
+      popup.style.setProperty("--dropdown-left", `${left - header.getBoundingClientRect().left}px`);
+    };
+
+    align();
+    const observer = new ResizeObserver(align);
+    observer.observe(popup);
+    observer.observe(trigger);
+    observer.observe(header);
+    return () => observer.disconnect();
+  }, [desktopSection]);
+
   function keyboard(event: KeyboardEvent<HTMLDivElement>, item: HeaderItem) {
     cancelHover();
     touchActivation.current = null;
@@ -176,7 +203,7 @@ export function Header() {
                   {item.label}
                   {item.children && <ChevronDown size={15} className={styles.parentCaret} aria-hidden="true" />}
                 </Link>
-                {item.children && <div id={menuId} data-submenu hidden={!expanded} className="absolute inset-x-0 top-full z-10" onPointerEnter={cancelHover}>
+                {item.children && <div id={menuId} data-submenu hidden={!expanded} className={styles.dropdownPosition} onPointerEnter={cancelHover}>
                   {expanded && <div data-dropdown-panel className={styles.menuPanel}>
                     <DropdownLinks item={item} idPrefix={menuId} pathname={pathname} fragment={fragment} onNavigate={navigate} />
                   </div>}

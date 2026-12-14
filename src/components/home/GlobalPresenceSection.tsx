@@ -11,24 +11,27 @@ import { section, shell, title } from "@/lib/site-styles";
 const capabilities = [
   {
     icon: Globe2,
-    title: "Global perspective",
+    title: "Global Expertise",
     description:
-      "Research experience that travels across markets and study settings.",
+      "Delivering clinical research expertise across international markets and diverse study environments.",
   },
   {
     icon: Layers3,
-    title: "Phase I–IV",
-    description: "Support through every stage of clinical development.",
+    title: "End-to-End Support",
+    description:
+      "Supporting every phase of clinical development, from Phase I through Phase IV.",
   },
   {
     icon: UsersRound,
-    title: "Connected teams",
-    description: "Clinical, data and specialist expertise working together.",
+    title: "Connected Teams",
+    description:
+      "Bringing together experienced clinical and specialized professionals across our global locations to deliver seamless research support.",
   },
   {
     icon: Network,
-    title: "Flexible delivery",
-    description: "Full-service and embedded support shaped to each program.",
+    title: "Flexible Delivery",
+    description:
+      "Providing tailored full-service CRO and FSP solutions to meet evolving project needs.",
   },
 ];
 
@@ -43,12 +46,14 @@ export function GlobalPresenceSection() {
         className={`${shell} relative grid items-center gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.08fr)] lg:gap-12 xl:gap-18`}
       >
         <div className="relative z-10">
-          <h2 id="global-presence-title" className={title}>
-            Global <span className="text-[#0068a5]">presence.</span>
+          <h2 id="global-presence-title" className={`${title} text-balance`}>
+            A Global Presence.{" "}
+            <span className="text-[#0068a5]">One Connected Team</span>
           </h2>
           <p className="mt-6 max-w-145 text-lg leading-[1.65] text-[#526d7d]">
-            Bringing people, science and technology together to support clinical
-            research wherever it moves next.
+            Bringing together global expertise, experienced teams, and advanced
+            technology to deliver seamless clinical research solutions across
+            international markets.
           </p>
 
           <div className="mt-10 grid gap-4 sm:grid-cols-2 sm:gap-5">

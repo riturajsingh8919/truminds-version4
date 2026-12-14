@@ -1,102 +1,156 @@
 {
   "metadata": {
     "title": "About Us | TruMinds Clinical",
-    "description": "Meet TruMinds Clinical: global CRO, FSP, clinical staffing and connected eClinical expertise for pharmaceutical, biotechnology, medical device and medical diagnostics organizations."
+    "description": "Learn how TruMinds Clinical brings together clinical operations, biometrics, specialist teams and TruForm technology to support Phase I–IV research."
   },
   "hero": {
-    "eyebrow": "About TruMinds Clinical",
-    "title": "Experience that moves",
-    "highlight": "research forward.",
-    "description": "Clinical operations, biometrics and specialist teams, connected around your study. We bring people, science and technology together to support clinical development from Phase I through Phase IV.",
-    "image": "/about-main.jpg",
-    "imageAlt": "Laboratory researchers reviewing a clipboard together",
-    "imageCaption": "People. Science. Shared progress.",
-    "primaryLabel": "Talk to our team",
-    "secondaryLabel": "Meet our leadership"
+    "title": "Clinical expertise for",
+    "highlight": "the work ahead.",
+    "description": "TruMinds Clinical supports Phase I–IV research through full-service CRO delivery, functional teams, clinical staffing and TruForm technology."
   },
-  "navigation": [
-    { "label": "Our story", "href": "#our-story", "icon": "story" },
-    { "label": "Markets we serve", "href": "#markets-we-serve", "icon": "markets" },
-    { "label": "Our approach", "href": "#our-approach", "icon": "approach" },
-    { "label": "Our leadership", "href": "#leadership-team", "icon": "people" }
-  ],
-  "overview": {
-    "eyebrow": "Who we are",
-    "title": "Global expertise.",
-    "highlight": "A shared commitment.",
+  "introduction": {
+    "title": "Clinical research takes many kinds of expertise",
     "paragraphs": [
-      "TruMinds Clinical is a trusted global provider of Contract Research Organization (CRO), Functional Service Provider (FSP), and Clinical Staffing solutions for pharmaceutical, biotechnology, CRO, and medical device organizations.",
-      "Supporting Phase I through Phase IV clinical development, we deliver scalable, high-quality services tailored to each client's unique needs.",
-      "Our customized approach combines industry expertise, operational excellence, and specialized talent to help accelerate clinical programs and drive successful outcomes across diverse therapeutic areas through our global presence in the United States, Canada, the United Kingdom, Europe, and India."
-    ],
-    "reachLabel": "Expertise across borders",
-    "regions": ["United States", "Canada", "United Kingdom", "Europe", "India"],
-    "reachLinkLabel": "Explore our global presence",
-    "reachLink": "/#global-presence"
+      "TruMinds Clinical helps life sciences teams carry out the work behind a study, from coordinating sites and reviewing study records to preparing datasets and reports. A site’s answer to a data query can affect what an analyst sees weeks later. Our operations and biometrics teams work across those points so the people making decisions have the context they need.",
+      "We support programs from Phase I through Phase IV. The work can range from a defined programming assignment to coordinating several functions across a study. TruForm, our eClinical platform, supports the teams who capture data, manage study activities, review records and prepare reports."
+    ]
   },
-  "markets": {
-    "eyebrow": "Markets we serve",
-    "title": "Different challenges.",
-    "highlight": "The same commitment to care.",
-    "description": "We work with organizations across life sciences, shaping our expertise around their clinical programs, specialist teams and research priorities.",
-    "featured": {
-      "title": "Medical Diagnostics",
-      "icon": "diagnostics",
-      "description": "Supporting organizations advancing diagnostic tools and technologies, with clinical research expertise and specialist talent shaped around their programs.",
-      "actionLabel": "Discuss your program"
+  "pages": {
+    "our-story": {
+      "title": "From clinical data to connected study delivery",
+      "description": "Our roots in clinical programming inform how we bring study operations, biometrics and technology together today.",
+      "photoPage": "/about-us",
+      "sections": [
+        {
+          "label": "The beginning",
+          "title": "A career built around clinical data",
+          "text": "Venkat Panchumarthi began his career as a lead SAS and R programmer, working with biotech, pharmaceutical and CRO teams and contributing to FDA submissions. In 2006 he founded a CRO services company in King of Prussia, Pennsylvania. The work started close to the study data, where programmers had to explain how records collected at sites became the tables and figures a study team used."
+        },
+        {
+          "label": "The next chapter",
+          "title": "From an early CRO to TruMinds Technologies",
+          "text": "Venkat later led a merger with the French company Alten, which preceded the formation of TruMinds Technologies. The through line was the work of turning clinical information into something different teams could use. Programming depends on how data is collected and clarified, and reporting depends on decisions made earlier in the study."
+        },
+        {
+          "label": "The company today",
+          "title": "The work behind a study, brought together",
+          "text": "TruMinds Clinical now supports the functions on both sides of those handoffs, from site operations and data management through biostatistics, programming and reporting. That history also gives TruForm a practical purpose. The platform supports the everyday tasks of capturing study information, tracking its review and getting the right version to the next team."
+        }
+      ]
     },
-    "items": [
-      {
-        "title": "Pharmaceutical",
-        "icon": "pharma",
-        "description": "Clinical research and biometrics expertise supporting pharmaceutical development from Phase I through Phase IV."
-      },
-      {
-        "title": "Biotechnology",
-        "icon": "biotech",
-        "description": "Flexible clinical and specialist support for organizations advancing innovative therapies."
-      },
-      {
-        "title": "Medical Devices",
-        "icon": "devices",
-        "description": "Clinical, data and technical expertise for organizations developing medical devices and technologies."
-      },
-      {
-        "title": "Contract Research Organizations",
-        "icon": "cro",
-        "description": "Functional expertise and experienced professionals working alongside CRO teams as program needs evolve."
+    "markets-we-serve": {
+      "title": "Markets we serve",
+      "description": "We support pharmaceutical, biotechnology, medical device, diagnostics and CRO teams around the work that each program needs to deliver.",
+      "photoPage": "/services/full-service-cro",
+      "sectors": [
+        {
+          "icon": "pharma",
+          "title": "Pharmaceutical",
+          "description": "Sponsors running a Phase I–IV program may need to coordinate clinical operations, safety, data review and reporting across several teams. We can provide broader CRO delivery or take responsibility for a defined workstream alongside the sponsor.",
+          "focus": "Study delivery, biometrics and reporting",
+          "example": "For a reporting milestone, clinical operations may need to resolve site follow-up while biometrics prepares the analysis inputs. The teams can agree what has to be complete before data passes to reporting and who signs off on open items."
+        },
+        {
+          "icon": "biotech",
+          "title": "Biotechnology",
+          "description": "A biotech team may have strong scientific leadership and need additional specialists ahead of a study or reporting milestone. We can help define what needs to be delivered, how it will be reviewed and where an embedded team or individual specialist fits.",
+          "focus": "Functional support and specialist capacity",
+          "example": "Ahead of an interim analysis, a sponsor may need a statistical programmer to take on a defined set of outputs while its internal team keeps scientific oversight."
+        },
+        {
+          "icon": "devices",
+          "title": "Medical devices",
+          "description": "Device studies can bring together different sites, assessment methods and evidence needs. Our operations and data teams help coordinate the work and make clear how study information is collected, reviewed and handed over.",
+          "focus": "Site coordination, data capture and endpoint workflows",
+          "example": "If several sites use different local workflows, the project team can agree how to record assessments consistently and which questions need a specialist review."
+        },
+        {
+          "icon": "diagnostics",
+          "title": "Medical diagnostics",
+          "description": "When a program draws information from multiple teams or locations, the study needs a clear process for checking that those records can be used together. We support coordination, data review and the handoff to analysis and reporting.",
+          "focus": "Clinical operations and data review",
+          "example": "For a program that draws on several data sources, the team can document which source owns each record, how discrepancies are queried and who approves the data for analysis."
+        },
+        {
+          "icon": "cro",
+          "title": "Contract research organizations",
+          "description": "CRO partners can bring in clinical, data or programming specialists for a defined program need. We work within the agreed tools and procedures and clarify deliverables, review ownership and escalation at the start.",
+          "focus": "Embedded functions and clinical staffing",
+          "example": "When a study adds sites or a deliverable moves forward, an embedded team can take on a set of activities with the same reporting and escalation route the CRO already uses."
+        }
+      ]
+    },
+    "our-approach": {
+      "title": "How we work with study teams",
+      "description": "We agree what the study needs next, who owns the work and how teams will review it together.",
+      "photoPage": "/services/fsp-services",
+      "steps": [
+        {
+          "title": "Start with the next decision",
+          "text": "We ask what the team needs to deliver next, such as a site activation, a data review or an analysis package. From there we work through the scope, deadlines, systems and dependencies that could affect delivery."
+        },
+        {
+          "title": "Agree who prepares, reviews and approves",
+          "text": "We define who owns each deliverable and who can resolve an exception before work starts. Depending on the scope, this may involve a full-service team, a defined functional team or an individual specialist working within the client’s processes."
+        },
+        {
+          "title": "Review the handoffs as the study changes",
+          "text": "When priorities change, the teams need a shared view of the affected work. We use agreed review points to track open questions, confirm decisions and update the scope or timing where needed. Where TruForm is part of the work, it supports the relevant workflow, from data capture and oversight to analysis and reporting."
+        }
+      ],
+      "models": [
+        {
+          "title": "Full-service CRO",
+          "text": "Coordinate work across clinical operations, biometrics and specialist functions."
+        },
+        {
+          "title": "Functional service provider",
+          "text": "Bring in a defined function such as clinical data management, programming or biostatistics."
+        },
+        {
+          "title": "Clinical staffing",
+          "text": "Add targeted expertise for a specific role or period within an established team."
+        },
+        {
+          "title": "TruMinds AI and TruForm",
+          "text": "Support study workflows with connected technology for the tasks and review decisions involved."
+        }
+      ],
+      "reviewExample": {
+        "title": "What a review can look like",
+        "text": "Before a planned data transfer, the teams identify the dataset and version to be delivered, the queries still open and any decisions the receiving team needs to know about. They agree which issues can travel with the delivery and which need to be resolved first. At the next review, they confirm who took each action and whether the delivery date still holds."
       }
+    },
+    "our-leadership": {
+      "title": "Meet our leadership",
+      "description": "Our leadership brings experience across clinical programming, statistics, data science, operations and global partnerships.",
+      "photoPage": "/services/clinical-staffing",
+      "introduction": "The leadership team spans programming and statistics, AI and data science, India operations, and business development across markets. Their biographies trace the experience each person brings to TruMinds, from regulatory submissions and research technology to building teams and long-term partnerships."
+    }
+  },
+  "globalReach": {
+    "title": "Expertise across borders",
+    "description": "TruMinds Clinical has listed offices in Dallas, Somerset, Toronto, London and Hyderabad. Our wider reach also includes Europe.",
+    "regions": [
+      "United States",
+      "Canada",
+      "United Kingdom",
+      "Europe",
+      "India"
     ]
   },
-  "approach": {
-    "eyebrow": "How we work",
-    "title": "The right expertise.",
-    "highlight": "Working as one.",
-    "description": "From full-service delivery to embedded support and connected technology, our work is organized around the questions each program needs to answer and the people responsible for answering them.",
-    "items": [
-      {
-        "icon": "clinical",
-        "title": "Scientific expertise",
-        "description": "Clinical operations, biometrics and regulatory perspectives brought together around each study, from startup through submission and post-marketing activities."
-      },
-      {
-        "icon": "people",
-        "title": "Specialist people",
-        "description": "Experienced professionals and flexible delivery models, shaped around the capabilities a study or development portfolio needs."
-      },
-      {
-        "icon": "technology",
-        "title": "Connected technology",
-        "description": "Our TruForm platform brings automation and AI into the clinical data lifecycle, connecting SDTM, ADaM and final TLF generation."
-      }
-    ],
-    "servicesTitle": "A model that fits your program",
-    "servicesDescription": "Explore the different ways to work with TruMinds.",
-    "serviceLinks": [
-      { "slug": "full-service-cro", "icon": "clinical" },
-      { "slug": "truminds-ai", "icon": "technology" },
-      { "slug": "fsp-services", "icon": "approach" },
-      { "slug": "clinical-staffing", "icon": "people" }
-    ]
-  }
+  "companyAtAGlance": [
+    {
+      "value": "Phase I–IV",
+      "label": "Clinical development support"
+    },
+    {
+      "value": "8",
+      "label": "Therapeutic areas"
+    },
+    {
+      "value": "5",
+      "label": "Offices across four countries"
+    }
+  ]
 }

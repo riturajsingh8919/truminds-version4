@@ -9,6 +9,7 @@ export const metadata: Metadata = {
 export default function PrivacyPolicyPage() {
   return (
     <PolicyPage
+      path="/privacy-policy"
       heading="Privacy Policy"
       intro="This page explains the basic information involved when you use this website to contact TruMinds Clinical. Client and clinical research data are handled under separate arrangements."
       sections={[

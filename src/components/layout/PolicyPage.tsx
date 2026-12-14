@@ -1,5 +1,5 @@
-import Link from "next/link";
-import { ArrowUpRight, Mail } from "lucide-react";
+import { SectionNavigation } from "@/components/layout/SectionNavigation";
+import { Mail } from "lucide-react";
 import { InnerPageHero } from "@/components/layout/InnerPageHero";
 import { shell } from "@/lib/site-styles";
 
@@ -10,6 +10,7 @@ type PolicySection = {
 
 type PolicyPageProps = {
   heading: string;
+  path: string;
   intro: string;
   sections: PolicySection[];
 };
@@ -20,12 +21,13 @@ const related = [
   { label: "Cookie Policy", href: "/cookie-policy" },
 ];
 
-export function PolicyPage({ heading, intro, sections }: PolicyPageProps) {
+export function PolicyPage({ heading, path, intro, sections }: PolicyPageProps) {
   return (
     <article className="bg-white text-[#0a2038]">
       <InnerPageHero titleId="policy-page-title" title={heading} description={intro} />
 
-      <div className={`${shell} copy-on-light grid gap-12 py-16 md:py-22 lg:grid-cols-[minmax(0,1fr)_240px] lg:gap-20`}>
+      <SectionNavigation label="Website policies" links={related} current={path} />
+      <div className={`${shell} copy-on-light py-16 md:py-22`}>
         <div className="max-w-205 divide-y divide-[#e1ebee]">
           {sections.map((section) => (
             <section key={section.heading} className="py-7 first:pt-0">
@@ -56,24 +58,6 @@ export function PolicyPage({ heading, intro, sections }: PolicyPageProps) {
             </a>
           </section>
         </div>
-
-        <nav className="h-fit border-t border-[#dae8ec] pt-6 lg:sticky lg:top-32" aria-label="Related policies">
-          <h2 className="text-lg font-semibold tracking-[.08em] text-[#006b78] uppercase">
-            Website policies
-          </h2>
-          <div className="mt-5 flex flex-col gap-4">
-            {related.map((item) => (
-              <Link
-                href={item.href}
-                key={item.href}
-                className="group flex items-center justify-between gap-2 text-lg font-medium text-[#38576b] transition-colors hover:text-[#0068a5]"
-              >
-                {item.label}
-                <ArrowUpRight size={16} className="shrink-0 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" aria-hidden="true" />
-              </Link>
-            ))}
-          </div>
-        </nav>
       </div>
     </article>
   );

@@ -2,7 +2,7 @@ import {
   AboutSection,
   GivingBackSection,
   HeroSection,
-  InsightsSection,
+  HomeResourcesSection,
   PlatformSection,
   ServicesSection,
   TherapeuticSection,
@@ -16,13 +16,13 @@ export default function HomePage() {
     <>
       <HeroSection />
       <AboutSection />
-      <ServicesSection />
-      <PlatformSection />
-      <TherapeuticSection />
-      <GivingBackSection />
       <LeadershipSection />
+      <ServicesSection />
+      <TherapeuticSection />
+      <PlatformSection />
+      <GivingBackSection />
       <ConsultationJourney />
-      <InsightsSection />
+      <HomeResourcesSection />
       <GlobalPresenceSection />
     </>
   );

@@ -1,3 +1,4 @@
+import { SectionNavigation } from "@/components/layout/SectionNavigation";
 import Link from "next/link";
 import { ArrowRight, ArrowUpRight, Plus } from "lucide-react";
 import { InnerPageHero } from "@/components/layout/InnerPageHero";
@@ -13,20 +14,9 @@ export function ProductDetailPage({ product }: { product: TruFormProduct }) {
 
   return (
     <>
-      <InnerPageHero pagePath={`/truminds-ai/${product.slug}`} titleId="product-title" title={product.title} description={detail.hero.description} ancestors={[{ label: "Products", href: "/products" }]}>
-        <div className="flex flex-wrap items-center gap-x-6 gap-y-2 text-lg font-medium"><span className="font-semibold text-[#173f55]">{detail.fullName}</span><span className="text-[#416375]">{detail.category}</span><ul className="flex flex-wrap gap-x-4 gap-y-2 text-[#006779]">{detail.hero.tags.map(tag => <li key={tag}>{tag}</li>)}</ul></div>
-      </InnerPageHero>
+      <InnerPageHero pagePath={`/truminds-ai/${product.slug}`} titleId="product-title" title={product.title} description={detail.hero.description} ancestors={[{ label: "Products", href: "/products" }]} />
 
-      <nav aria-label={productPageCopy.productNavigationLabel} className="border-b border-[#dbe7eb] bg-white">
-        <div className={`${shell} overflow-x-auto py-4`}>
-          <div className="flex w-max min-w-full items-center justify-between gap-1">
-            {truformProducts.map((item) => {
-              const current = item.slug === product.slug;
-              return <Link href={`/truminds-ai/${item.slug}`} key={item.slug} aria-label={item.title} aria-current={current ? "page" : undefined} className={`inline-flex min-h-14 min-w-20 items-center justify-center rounded-xl border px-4 py-3 text-lg font-medium transition-[color,background-color,border-color] duration-250 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0068a5] motion-reduce:transition-none ${current ? "border-[#082b43] bg-[#082b43] text-white" : "border-transparent text-[#36576b] hover:border-[#c6dfe5] hover:bg-[#edf6f8] hover:text-[#0068a5]"}`}>{item.detail.name}</Link>;
-            })}
-          </div>
-        </div>
-      </nav>
+      <SectionNavigation label={productPageCopy.productNavigationLabel} current={`/truminds-ai/${product.slug}`} links={truformProducts.map(item => ({ label: item.detail.name, href: `/truminds-ai/${item.slug}` }))} />
 
       <section id="product-overview" aria-labelledby="product-overview-title" className={`${section} copy-on-light bg-white`}>
         <div className={`${shell} grid items-start gap-10 lg:grid-cols-[minmax(0,.84fr)_minmax(0,1.16fr)] lg:gap-16 xl:gap-24`}>

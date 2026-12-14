@@ -1,4 +1,6 @@
 import content from "@/data/services.json";
+import { getPageHeaderImage } from "@/data/page-header-images";
+import { validationGroups } from "@/lib/validation-compliance";
 
 export type ServiceFeature = {
   icon: string;
@@ -67,6 +69,41 @@ export type Service = {
 
 export const services: Service[] = content.services;
 export const servicePageCopy = content.ui;
+export const serviceDirectory = [
+  ...services.map(({ slug, title, description, hoverDescription, image, imageAlt, imagePosition, detail }) => ({
+    slug,
+    title,
+    description,
+    hoverDescription,
+    image,
+    imageAlt,
+    imagePosition,
+    headline: detail.headline,
+    icon: detail.overview.highlights[0].icon,
+    landscape: getPageHeaderImage(`/services/${slug}`),
+  })),
+  ...validationGroups.map((group) => {
+    const landscape = getPageHeaderImage(group.imagePath);
+    return {
+      slug: group.id,
+      title: group.title,
+      description: group.description,
+      hoverDescription: group.capabilitiesDescription,
+      image: landscape.src,
+      imageAlt: landscape.alt,
+      imagePosition: "center",
+      headline: group.headline,
+      icon: group.icon,
+      landscape,
+    };
+  }),
+];
+
+export const serviceNavigation = serviceDirectory.map(({ slug, title }) => ({
+  href: `/services/${slug}`,
+  label: title,
+}));
+
 const capabilities: ServiceCapability[] = content.capabilities;
 const capabilityGroups: Record<string, string[]> = content.capabilityGroups;
 

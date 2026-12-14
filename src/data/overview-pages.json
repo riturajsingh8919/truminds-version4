@@ -1,6 +1,6 @@
 {
   "services": {
-    "metadata": { "title": "Services | TruMinds Clinical", "description": "Explore TruMinds Clinical services: full-service CRO, TruMinds AI, FSP services and clinical staffing, with clinical and biometrics expertise across Phase I–IV." },
+    "metadata": { "title": "Services | TruMinds Clinical", "description": "Explore TruMinds Clinical services: full-service CRO, TruMinds AI, FSP services, clinical staffing, validation, and compliance, with clinical and biometrics expertise across Phase I–IV." },
     "hero": { "eyebrow": "Clinical expertise, connected", "title": "Services", "headline": "The right expertise, at every stage.", "description": "From full-service delivery to embedded specialist teams and connected technology, we shape our support around the needs of your study.", "image": "/services/full-service-cro.jpg", "imageAlt": "Clinical professionals collaborating on patient care", "imageAspect": "portrait", "primaryLabel": "Explore our services", "primaryHref": "#service-models" },
     "navigation": [
       { "label": "Delivery models", "href": "#service-models", "icon": "team" },

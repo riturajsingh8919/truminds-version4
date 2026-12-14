@@ -1,7 +1,8 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
-import { services } from "@/lib/services";
+import { serviceNavigation } from "@/lib/services";
+import { validationGroups } from "@/lib/validation-compliance";
 import { aiServices } from "@/lib/truminds-ai";
 import { shell } from "@/lib/site-styles";
 
@@ -24,6 +25,7 @@ const serviceLinks = [
   { label: "FSP Services", href: "/services/fsp-services" },
   { label: "Technology Solutions", href: "/services/truminds-ai" },
   { label: "Staffing Solutions", href: "/services/clinical-staffing" },
+  ...validationGroups.map(({ id, title }) => ({ label: title, href: `/services/${id}` })),
   { label: "TruMinds AI", href: "/services/truminds-ai" },
   { label: "TruForm Platform", href: "/products" },
 ];
@@ -88,7 +90,7 @@ export function Footer() {
         <nav aria-label="All service pages" className="border-t border-[#dce7eb] py-9">
           <h2 className="mb-5 text-lg font-semibold tracking-[.08em] text-[#007d93] uppercase">Explore every service and solution</h2>
           <div className="grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-5">
-            {services.map((item) => <Link prefetch={false} key={item.slug} href={`/services/${item.slug}`} className={linkClass}>{item.title}</Link>)}
+            {serviceNavigation.map((item) => <Link prefetch={false} key={item.href} href={item.href} className={linkClass}>{item.label}</Link>)}
             {aiServices.map((item) => <Link prefetch={false} key={item.slug} href={`/truminds-ai/${item.slug}`} className={linkClass}>{item.title}</Link>)}
           </div>
         </nav>
